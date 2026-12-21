@@ -1,2 +1,1 @@
 echo "This is for conflict text"
-echo "updated"
